@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daffa Zain Aryatama — Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- INTRO LOADER -->
+  <div id="intro">
+    <div class="intro-content">
+      <div class="intro-logo">DAFFA</div>
+      <div class="intro-line"></div>
+    </div>
+  </div>
+
+  <div id="page-transition"></div>
+
+<nav>
+  <div class="logo">DAFFA</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1 id="hero-title">
+      <span>Daffa</span>
+      <span>Zain</span>
+      <span>Aryatama</span>
+    </h1>
+
+    <p class="typing" id="hero-subtitle">
+      UI/UX Designer • Data Analyst • Risk Analyst
+    </p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="Daffa_Zain_Aryatama_CV.pdf" download class="btn outline">
+        <i class="fa-solid fa-download"></i> Download CV
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img src="img/profile.jpg" alt="Daffa">
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section about-grid">
+    <div>
+        <h2>About Me</h2>
+
+        <p>
+            I am an Information Technology graduate who enjoys working at the intersection of design, data, and systems.
+            I don't just design interfaces — I design solutions that make complex problems simpler, clearer, and more usable.
+        </p>
+
+        <p>
+            My background in UI/UX, data analysis, and system analysis allows me to see problems from both user and business perspectives.
+            I enjoy breaking down messy problems, structuring them, and turning them into practical digital solutions.
+        </p>
+
+        <p>
+            I believe good digital products are not only visually appealing, but also logical, efficient, and meaningful.
+            That mindset is what I bring into every project I work on.
+        </p>
+    </div>
+
+
+  <div class="about-highlight">
+    <div class="highlight-box reveal">
+      <h3>🎯 Focus</h3>
+      <p>UI/UX, Data, Risk, IT Systems</p>
+    </div>
+    <div class="highlight-box reveal">
+      <h3>🧠 Approach</h3>
+      <p>Analytical, Structured, User-Centered</p>
+    </div>
+    <div class="highlight-box reveal">
+      <h3>🚀 Goal</h3>
+      <p>Transforming complex problems into simple, usable digital solutions</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- EXPERTISE -->
+<section id="expertise" class="section about-grid">
+  <h2>Skill</h2>
+  <div class="grid-4">
+    <div class="service-card reveal">
+        <h3>UI/UX Design</h3>
+        <p>Designing user-centered interfaces, wireframes, and high-fidelity prototypes.</p>
+    </div>
+
+    <div class="service-card reveal">
+        <h3>Data Analysis</h3>
+        <p>Processing, analyzing, and visualizing data to support decision making.</p>
+    </div>
+
+    <div class="service-card reveal">
+        <h3>Risk Analysis</h3>
+        <p>Identifying, assessing, and managing IT and business risks.</p>
+    </div>
+
+    <div class="service-card reveal">
+        <h3>IT & System Analysis</h3>
+        <p>Analyzing systems, workflows, and business requirements.</p>
+    </div>
+</div>
+</section>
+
+<section id="skills" class="section about-grid">
+  <h2>Tech Stack & Skills</h2>
+
+  <div class="stack-grid">
+    <div class="stack-item">Figma</div>
+    <div class="stack-item">UI/UX Design</div>
+    <div class="stack-item">Data Analysis</div>
+    <div class="stack-item">Risk Analysis</div>
+    <div class="stack-item">Excel</div>
+    <div class="stack-item">MySQL</div>
+    <div class="stack-item">System Analysis</div>
+    <div class="stack-item">IT Management</div>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section about-grid">
+  <h2>Project</h2>
+
+  <div class="projects-grid">
+
+    <!-- EnvyNav -->
+    <div class="case-card reveal" onclick="openCase('envy')">
+      <div class="case-thumb">
+        <img src="img/projects/envynav.png" alt="EnvyNav App">
+        <div class="case-overlay">
+          <span>View Case Study →</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>EnvyNav — Eco Lifestyle App</h3>
+        <p>Mobile application focused on sustainability and eco-friendly habits.</p>
+        <div class="tags">
+          <span>UI/UX</span><span>Research</span><span>Figma</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loop -->
+    <div class="case-card reveal" onclick="openCase('loop')">
+      <div class="case-thumb">
+        <img src="img/projects/loop.png" alt="Loop App">
+        <div class="case-overlay">
+          <span>View Case Study →</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Loop — Live Streaming App</h3>
+        <p>Modern mobile live streaming experience with intuitive navigation.</p>
+        <div class="tags">
+          <span>UI Design</span><span>UX Flow</span><span>Prototype</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cashier -->
+    <div class="case-card reveal" onclick="openCase('pos')">
+      <div class="case-thumb">
+        <img src="img/projects/cashier.png" alt="Cashier POS App">
+        <div class="case-overlay">
+          <span>View Case Study →</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Cashier App — POS System</h3>
+        <p>Point-of-sale system for cafés and restaurants.</p>
+        <div class="tags">
+          <span>System Design</span><span>Dashboard</span><span>UX</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section about-grid">
+  <h2>Experience & Education</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item reveal">
+      <span class="dot"></span>
+      <div class="timeline-card">
+        <h3>PT Elyphsoft Teknologi Asia</h3>
+        <p>Information Systems & Management Intern</p>
+        <span class="tag">Internship</span>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <span class="dot"></span>
+      <div class="timeline-card">
+        <h3>Badan Pusat Statistik Jawa Barat</h3>
+        <p>Statistical Information Systems Analyst</p>
+        <span class="tag">Government (Internship)</span>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <span class="dot"></span>
+      <div class="timeline-card">
+        <h3>Telkom University</h3>
+        <p>Bachelor of Information Technology — GPA 3.66</p>
+        <span class="tag">Education</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section about-grid">
+  <h2>Let's Work Together</h2>
+
+  <div class="contact-list">
+
+    <a href="mailto:daffazaryatama06@gmail.com" class="contact-item">
+      <i class="fa-solid fa-envelope"></i>
+      <span>daffazaryatama06@gmail.com</span>
+    </a>
+
+    <a href="tel:081223099450" class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <span>081223099450</span>
+    </a>
+
+    <a href="https://www.linkedin.com/in/daffa-zain-aryatama-590504292" target="_blank" class="contact-item">
+      <i class="fa-brands fa-linkedin"></i>
+      <span>Daffa Zain Aryatama</span>
+    </a>
+
+    <a href="https://instagram.com/daffaaryatama_" target="_blank" class="contact-item">
+      <i class="fa-brands fa-instagram"></i>
+      <span>@daffaaryatama_</span>
+    </a>
+
+  </div>
+</section>
+
+
+<footer>© 2026 Daffa Zain Aryatama</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">×</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
